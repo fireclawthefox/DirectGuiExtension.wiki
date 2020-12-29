@@ -12,6 +12,7 @@ updateOnWindowResize : Boolean If set to True, the sizer will be resized when th
 
 childUpdateSizeFunc : Function pointer A function that will be called whenever the sizers' size gets changed. This usually will be a function of the child element to refresh it accordingly. Some of the widgets provided by this extension, like the DirectBoxSizer, should pass their refresh function to update correctly. E.g.:
 
-.. code:: python
+::
+
    DirectAutoSizer(child=myBoxSizer, childUpdateSizeFunc=myBoxSizer.refresh)
 
