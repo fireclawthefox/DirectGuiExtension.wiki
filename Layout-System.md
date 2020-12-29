@@ -2,7 +2,7 @@ The layout system provides GUI widgets to ease the process of creating extensive
 
 There are currently three elements available which should be sufficient for most layout needs in combination with the already existing DirectGUI widgets.
 
-- DirectAutoSizer
+- <a href="https://github.com/fireclawthefox/DirectGuiExtension/wiki/DirectAutoSizer">DirectAutoSizer</a> 
 - DirectBoxSizer
 - DirectGridSizer
  
