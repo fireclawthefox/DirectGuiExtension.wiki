@@ -1,5 +1,7 @@
 The helper class contains some functions to get more accurate positions and sizes of DirectGui widgets
 
+## Functions
+
 **getBorderSize(guiItem)**<br>
 Returns the border width of the given item if it has an actual frameSize and correct frameStyle. Otherwise returns (0,0)
 
@@ -18,8 +20,8 @@ Returns the left bounding value including border size and scale factor
 **getRealRight(guiItem)**<br>
 Returns the right bounding value including border size and scale factor
 
-getRealTop(guiItem)<br>
+**getRealTop(guiItem)**<br>
 Returns the top bounding value including border size and scale factor
 
-getRealBottom(guiItem)<br>
+**getRealBottom(guiItem)**<br>
 Returns the bottom bounding value including border size and scale factor
